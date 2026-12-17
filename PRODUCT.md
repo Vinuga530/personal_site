@@ -34,7 +34,7 @@ The site is a public, single-page portfolio at vinugakisath.site. Visitors brows
 
 - Use the name Vinuga / Vinuga Kisath and the existing domain vinugakisath.site.
 - The requested voice is personal, mature, calm, and professional.
-- The requested visual direction is editorial / quiet luxury, with warm neutrals, ink-like dark tones, and one restrained accent.
+- The current visual direction is an editorial print collage: grayscale paper and ink, a vivid vermilion accent, oversized kinetic typography, and deliberate layered overlap.
 
 ## Evidence on Hand
 
