@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T11:07:32.206Z",
+  "title": "Design System: Vinuga Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Muted Mulberry",
+        "canonical": "#704456",
+        "tonalRamp": ["#1d000d", "#381224", "#552b3d", "#724658", "#906274", "#b07f92", "#daa7ba", "#ffe7f0"]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Mulberry Mist",
+        "canonical": "#c9a7b3",
+        "tonalRamp": ["#18040c", "#321923", "#4d313c", "#694c56", "#876773", "#a58590", "#cfadb9", "#ffe7ef"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Mineral Paper",
+        "canonical": "#e9ebe5",
+        "tonalRamp": ["#0b0c08", "#21221e", "#3a3b37", "#545651", "#71726d", "#8e908a", "#b6b8b2", "#edefe9"]
+      },
+      "paper-soft": {
+        "role": "neutral",
+        "displayName": "Soft Paper",
+        "canonical": "#f3f2eb",
+        "tonalRamp": ["#0c0b07", "#23221d", "#3b3b35", "#565550", "#73726c", "#908f89", "#b8b8b1", "#f0efe8"]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Dried Sage Paper",
+        "canonical": "#dfe3da",
+        "tonalRamp": ["#0a0c07", "#20231c", "#393c35", "#53574f", "#6f736b", "#8d9188", "#b5b9b0", "#ecf0e7"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Carbon Green",
+        "canonical": "#202a24",
+        "tonalRamp": ["#050d08", "#1a241e", "#333d37", "#4d5852", "#69756e", "#87938b", "#aebbb3", "#e5f2ea"]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Carbon",
+        "canonical": "#39453d",
+        "tonalRamp": ["#050e08", "#1a251d", "#323e36", "#4c5951", "#68756d", "#86938a", "#adbcb2", "#e4f3e9"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Lichen Grey",
+        "canonical": "#536057",
+        "tonalRamp": ["#040e07", "#19251d", "#323e36", "#4c5950", "#68766c", "#85938a", "#adbcb1", "#e4f3e8"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Pencil Rule",
+        "canonical": "#c3c9bf",
+        "tonalRamp": ["#090d06", "#1f231c", "#373c34", "#52574f", "#6e746b", "#8c9188", "#b4bab0", "#ebf1e6"]
+      },
+      "dark": {
+        "role": "neutral",
+        "displayName": "Forest Ink",
+        "canonical": "#26342d",
+        "tonalRamp": ["#030e08", "#18251f", "#303e37", "#4a5952", "#66766e", "#83948b", "#abbcb3", "#e2f4ea"]
+      },
+      "dark-text": {
+        "role": "neutral",
+        "displayName": "Warm Chalk",
+        "canonical": "#f1f0e8",
+        "tonalRamp": ["#0c0b07", "#23221c", "#3c3b34", "#56564f", "#73726b", "#908f88", "#b9b8b0", "#f0efe7"]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Chalk Shadow",
+        "canonical": "#d1d8d0",
+        "tonalRamp": ["#080d08", "#1e231d", "#373c36", "#515750", "#6d746c", "#8b918a", "#b3bab2", "#eaf1e9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Editorial display",
+        "purpose": "Large homepage statement and major section headings."
+      },
+      "section-heading": {
+        "displayName": "Section heading",
+        "purpose": "Alegreya titles that establish the page's reading rhythm."
+      },
+      "body": {
+        "displayName": "Reading text",
+        "purpose": "Public Sans paragraphs, navigation, and supporting copy."
+      },
+      "body-large": {
+        "displayName": "Lead text",
+        "purpose": "Hero introduction and current-status summary."
+      },
+      "label": {
+        "displayName": "Editorial label",
+        "purpose": "Compact uppercase metadata and status labels."
+      },
+      "action": {
+        "displayName": "Text action",
+        "purpose": "Semibold text links with understated directional cues."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mobile-menu",
+        "value": "0 14px 28px rgb(32 42 36 / 12%)",
+        "purpose": "Separate the open mobile navigation from the paper surface without elevating ordinary content."
+      }
+    ],
+    "motion": [
+      {
+        "name": "link-and-menu-transition",
+        "value": "160ms ease",
+        "purpose": "Subtle color, arrow, and disclosure-mark transitions."
+      },
+      {
+        "name": "project-row-transition",
+        "value": "180ms ease",
+        "purpose": "Quiet response to project-row interaction."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms duration; automatic scroll behavior",
+        "purpose": "Minimize transitions and disable smooth scrolling when the user requests reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "52rem"
+      },
+      {
+        "name": "mobile",
+        "value": "40rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Desktop wordmark navigation",
+      "kind": "nav",
+      "description": "A quiet wordmark and in-page links aligned above the editorial page.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary navigation\"><a class=\"ds-wordmark\" href=\"#top\">VINUGA</a><div class=\"ds-nav-links\"><a href=\"#about\">About</a><a href=\"#work\">Work</a><a href=\"#notes\">Notes</a><a href=\"#contact\">Contact</a></div></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:2rem;border-bottom:1px solid var(--rule);padding:1.5rem 0;color:var(--ink)}.ds-wordmark{color:var(--ink);font:700 .9rem var(--font-body);letter-spacing:.18em;text-decoration:none}.ds-nav-links{display:flex;gap:clamp(1.1rem,3vw,2.5rem)}.ds-nav-links a{color:var(--ink-soft);font:400 .85rem var(--font-body);text-decoration:none;transition:color 160ms ease}.ds-nav a:hover{color:var(--accent)}.ds-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:40rem){.ds-nav-links{gap:.9rem}.ds-nav-links a{font-size:.76rem}}"
+    },
+    {
+      "name": "Mobile disclosure navigation",
+      "kind": "nav",
+      "description": "Native disclosure navigation that remains keyboard operable and visually quiet.",
+      "html": "<details class=\"ds-mobile-menu\"><summary><span>Menu</span><span class=\"ds-menu-mark\" aria-hidden=\"true\"></span></summary><nav aria-label=\"Primary navigation\"><a href=\"#about\">About</a><a href=\"#work\">Work</a><a href=\"#notes\">Notes</a><a href=\"#contact\">Contact</a></nav></details>",
+      "css": ".ds-mobile-menu{position:relative;color:var(--ink);font:400 .84rem var(--font-body)}.ds-mobile-menu summary{display:flex;align-items:center;gap:.75rem;cursor:pointer;list-style:none;padding:.5rem 0}.ds-mobile-menu summary::-webkit-details-marker{display:none}.ds-menu-mark{position:relative;width:1rem;height:1rem}.ds-menu-mark:before,.ds-menu-mark:after{position:absolute;top:50%;left:0;width:100%;height:1px;background:currentColor;content:'';transition:transform 160ms ease}.ds-menu-mark:after{transform:translateY(4px)}.ds-mobile-menu[open] .ds-menu-mark:before{transform:rotate(45deg)}.ds-mobile-menu[open] .ds-menu-mark:after{transform:rotate(-45deg)}.ds-mobile-menu nav{position:absolute;top:calc(100% + 1rem);right:0;display:grid;min-width:16rem;padding:.5rem 1rem;border:1px solid var(--rule);background:var(--paper-soft);box-shadow:0 14px 28px rgb(32 42 36 / 12%)}.ds-mobile-menu nav a{padding:.75rem 0;color:var(--ink-soft);text-decoration:none}.ds-mobile-menu nav a+ a{border-top:1px solid var(--rule)}.ds-mobile-menu a:hover{color:var(--accent)}.ds-mobile-menu :focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
+    },
+    {
+      "name": "Editorial text action",
+      "kind": "custom",
+      "refersTo": "editorial-link",
+      "description": "A text-first link for moving to work or contact, with a small directional cue.",
+      "html": "<a class=\"ds-text-link\" href=\"#work\">Selected work <span aria-hidden=\"true\">&darr;</span></a>",
+      "css": ".ds-text-link{display:inline-flex;align-items:center;gap:.55rem;color:var(--accent);font:600 .92rem var(--font-body);text-decoration:none}.ds-text-link span{transition:transform 160ms ease}.ds-text-link:hover span{transform:translate(2px,-2px)}.ds-text-link:hover{color:var(--ink)}.ds-text-link:focus-visible{outline:2px solid var(--accent);outline-offset:4px}"
+    },
+    {
+      "name": "Current status band",
+      "kind": "custom",
+      "refersTo": "current-status-band",
+      "description": "The manual Now status, with a freshness marker and a separate focus summary.",
+      "html": "<section class=\"ds-status\"><div class=\"ds-status-heading\"><h2>Now</h2><p><span class=\"ds-status-dot\" aria-hidden=\"true\"></span>Last updated · 17 December</p></div><p class=\"ds-status-summary\">Balancing an internship with study in network technology and cyber security.</p><dl><div><dt>Current focus</dt><dd>Network technology and cyber security</dd></div><div><dt>Learning</dt><dd>Networking, security, Linux, and software</dd></div></dl></section>",
+      "css": ".ds-status{background:var(--dark);color:var(--dark-text);padding:clamp(3.5rem,7vw,6rem) 0}.ds-status-heading{display:flex;align-items:baseline;gap:1rem}.ds-status h2{margin:0;font:400 clamp(2.8rem,5vw,4.4rem)/1 var(--font-display);letter-spacing:-.035em}.ds-status-heading p{display:flex;align-items:center;gap:.5rem;color:var(--dark-muted);font:400 .75rem var(--font-body)}.ds-status-dot{width:.42rem;height:.42rem;border-radius:50%;background:var(--accent-soft)}.ds-status-summary{max-width:52ch;margin:1.5rem 0;color:var(--dark-text);font:400 clamp(1.05rem,1.7vw,1.3rem)/1.6 var(--font-body)}.ds-status dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgb(241 240 232 / 25%)}.ds-status dl div{padding:1.25rem 1.5rem 1.4rem 0}.ds-status dl div+div{padding-left:1.5rem;border-left:1px solid rgb(241 240 232 / 25%)}.ds-status dt{margin-bottom:.45rem;color:var(--accent-soft);font:700 .72rem var(--font-body);letter-spacing:.08em;text-transform:uppercase}.ds-status dd{margin:0;color:var(--dark-text);font:400 .91rem/1.65 var(--font-body)}@media(max-width:40rem){.ds-status dl{grid-template-columns:1fr}.ds-status dl div+div{padding-left:0;border-left:0;border-top:1px solid rgb(241 240 232 / 25%)}}"
+    },
+    {
+      "name": "Open project row",
+      "kind": "custom",
+      "description": "A project presentation divided by rules instead of a rounded card.",
+      "html": "<article class=\"ds-project\"><p class=\"ds-project-meta\">PERSONAL SITE</p><div><h3>This portfolio</h3><p>A small Astro and TypeScript site for my work, interests, and current focus.</p><p class=\"ds-project-tools\">Astro · TypeScript · CSS</p><a href=\"https://github.com/Vinuga530/personal_site\">Repository <span aria-hidden=\"true\">&nearr;</span></a></div></article>",
+      "css": ".ds-project{display:grid;grid-template-columns:minmax(8rem,.56fr) minmax(0,1fr);gap:1.4rem 2rem;padding:1.65rem 0 1.8rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.ds-project-meta{margin:0;padding-top:.35rem;color:var(--muted);font:600 .73rem var(--font-body);letter-spacing:.06em}.ds-project h3{margin:0 0 .55rem;color:var(--ink);font:400 clamp(1.35rem,2vw,1.7rem)/1.2 var(--font-display)}.ds-project p{margin:0;color:var(--ink-soft);font:400 .95rem/1.75 var(--font-body)}.ds-project .ds-project-tools{margin-top:.75rem;color:var(--muted);font-size:.78rem}.ds-project a{display:inline-flex;gap:.35rem;margin-top:.8rem;color:var(--accent);font:600 .82rem var(--font-body)}.ds-project a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:40rem){.ds-project{grid-template-columns:1fr;gap:.55rem}}"
+    },
+    {
+      "name": "Contact link row",
+      "kind": "custom",
+      "description": "A verified contact channel inside the final dark invitation band.",
+      "html": "<ul class=\"ds-contact\"><li><a href=\"mailto:vkisath2@gmail.com\"><span>Email</span><span>vkisath2@gmail.com</span><span aria-hidden=\"true\">&nearr;</span></a></li></ul>",
+      "css": ".ds-contact{margin:0;padding:0;border-top:1px solid rgb(241 240 232 / 30%);list-style:none}.ds-contact li{border-bottom:1px solid rgb(241 240 232 / 30%)}.ds-contact a{display:grid;grid-template-columns:5rem minmax(0,1fr) 1rem;align-items:baseline;gap:.6rem;padding:.8rem 0;color:var(--dark-text);font:400 .82rem var(--font-body);text-decoration:none}.ds-contact a span:first-child{color:var(--accent-soft);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.ds-contact a span:nth-child(2){justify-self:end}.ds-contact a:hover{color:var(--accent-soft)}.ds-contact a:focus-visible{outline:2px solid var(--accent-soft);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Working Field Journal",
+    "overview": "The site reads like a considered field journal: personal, observant, and grounded in the systems Vinuga is learning and working with. Its quiet-luxury direction comes from restraint rather than ornament: warm mineral paper, ink-dark passages, a single muted accent, editorial serif headlines, and generous room around the evidence.\n\nThe page is a continuous publication, not a product dashboard. It gives the writing and verified details the visual authority; fine rules, aligned metadata, and changes in paper tone do the organizing. The palette and structure should feel calm and human without making the work seem less technical.",
+    "keyCharacteristics": [
+      "Editorial hierarchy with a personal, measured voice.",
+      "Paper-like neutral surfaces, deep green-black bands, and rare mulberry accents.",
+      "Flat composition, precise dividers, and generous whitespace instead of card grids."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Mulberry marks a link, label, or small point of emphasis; it never becomes a gradient, glow, or large decorative field.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Rule",
+        "body": "Use Alegreya for display headings and Public Sans for everything that must scan quickly; do not introduce a third type family for decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper, Not Panels Rule",
+        "body": "Use alignment, spacing, tone, and rules to group content; keep project and interest entries open to the page.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep role, study, focus, active projects, availability, and update date centralized in the status data file.",
+      "Do label old or invalid status data as needing review rather than presenting it as current.",
+      "Do use semantic headings, visible keyboard focus, readable contrast, and reduced-motion support.",
+      "Do prioritize verifiable projects and keep claims close to their evidence.",
+      "Do preserve the sparse, continuous editorial rhythm across screen sizes."
+    ],
+    "donts": [
+      "Don't claim availability, online presence, active projects, achievements, or activity that is not supported by the configured data.",
+      "Don't add fake metrics, testimonials, badges, terminal interfaces, network diagrams, or decorative gradients.",
+      "Don't turn each section or project into a rounded card.",
+      "Don't add a new typeface or accent color without a clear, durable role."
+    ]
+  }
+}
