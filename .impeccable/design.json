@@ -1,130 +1,306 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T11:07:32.206Z",
+  "generatedAt": "2026-12-17T17:08:07.791Z",
   "title": "Design System: Vinuga Portfolio",
   "extensions": {
     "colorMeta": {
       "primary": {
         "role": "primary",
-        "displayName": "Muted Mulberry",
-        "canonical": "#704456",
-        "tonalRamp": ["#1d000d", "#381224", "#552b3d", "#724658", "#906274", "#b07f92", "#daa7ba", "#ffe7f0"]
+        "displayName": "Signal Vermilion",
+        "canonical": "#e64b35",
+        "tonalRamp": [
+          "#1e0100",
+          "#450400",
+          "#710a00",
+          "#a01300",
+          "#ca2e1a",
+          "#ee533c",
+          "#ff9784",
+          "#ffe9e4"
+        ]
+      },
+      "primary-text": {
+        "role": "primary",
+        "displayName": "Ink-Red",
+        "canonical": "#a62d1b",
+        "tonalRamp": [
+          "#1e0100",
+          "#450400",
+          "#700c00",
+          "#9b210e",
+          "#bd4330",
+          "#e0634e",
+          "#ff9783",
+          "#ffe9e4"
+        ]
       },
       "accent-soft": {
         "role": "primary",
-        "displayName": "Mulberry Mist",
-        "canonical": "#c9a7b3",
-        "tonalRamp": ["#18040c", "#321923", "#4d313c", "#694c56", "#876773", "#a58590", "#cfadb9", "#ffe7ef"]
+        "displayName": "Hot Coral",
+        "canonical": "#ff806b",
+        "tonalRamp": [
+          "#1e0100",
+          "#450300",
+          "#710900",
+          "#9a2112",
+          "#bc4432",
+          "#df6350",
+          "#ff9784",
+          "#ffe9e4"
+        ]
       },
       "paper": {
         "role": "neutral",
-        "displayName": "Mineral Paper",
-        "canonical": "#e9ebe5",
-        "tonalRamp": ["#0b0c08", "#21221e", "#3a3b37", "#545651", "#71726d", "#8e908a", "#b6b8b2", "#edefe9"]
+        "displayName": "Photocopy Grey",
+        "canonical": "#dedede",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "paper-soft": {
         "role": "neutral",
-        "displayName": "Soft Paper",
-        "canonical": "#f3f2eb",
-        "tonalRamp": ["#0c0b07", "#23221d", "#3b3b35", "#565550", "#73726c", "#908f89", "#b8b8b1", "#f0efe8"]
+        "displayName": "Fresh Sheet",
+        "canonical": "#f0f0f0",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "paper-deep": {
         "role": "neutral",
-        "displayName": "Dried Sage Paper",
-        "canonical": "#dfe3da",
-        "tonalRamp": ["#0a0c07", "#20231c", "#393c35", "#53574f", "#6f736b", "#8d9188", "#b5b9b0", "#ecf0e7"]
+        "displayName": "Carbon Copy",
+        "canonical": "#c9c9c9",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Carbon Green",
-        "canonical": "#202a24",
-        "tonalRamp": ["#050d08", "#1a241e", "#333d37", "#4d5852", "#69756e", "#87938b", "#aebbb3", "#e5f2ea"]
+        "displayName": "Registration Black",
+        "canonical": "#111111",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "ink-soft": {
         "role": "neutral",
-        "displayName": "Soft Carbon",
-        "canonical": "#39453d",
-        "tonalRamp": ["#050e08", "#1a251d", "#323e36", "#4c5951", "#68756d", "#86938a", "#adbcb2", "#e4f3e9"]
+        "displayName": "Soft Black",
+        "canonical": "#292929",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "muted": {
         "role": "neutral",
-        "displayName": "Lichen Grey",
-        "canonical": "#536057",
-        "tonalRamp": ["#040e07", "#19251d", "#323e36", "#4c5950", "#68766c", "#85938a", "#adbcb1", "#e4f3e8"]
+        "displayName": "Graphite",
+        "canonical": "#505050",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "rule": {
         "role": "neutral",
-        "displayName": "Pencil Rule",
-        "canonical": "#c3c9bf",
-        "tonalRamp": ["#090d06", "#1f231c", "#373c34", "#52574f", "#6e746b", "#8c9188", "#b4bab0", "#ebf1e6"]
+        "displayName": "Print Rule",
+        "canonical": "#a9a9a9",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "dark": {
         "role": "neutral",
-        "displayName": "Forest Ink",
-        "canonical": "#26342d",
-        "tonalRamp": ["#030e08", "#18251f", "#303e37", "#4a5952", "#66766e", "#83948b", "#abbcb3", "#e2f4ea"]
+        "displayName": "Black Ink Field",
+        "canonical": "#151515",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "dark-text": {
         "role": "neutral",
-        "displayName": "Warm Chalk",
-        "canonical": "#f1f0e8",
-        "tonalRamp": ["#0c0b07", "#23221c", "#3c3b34", "#56564f", "#73726b", "#908f88", "#b9b8b0", "#f0efe7"]
+        "displayName": "Paper White",
+        "canonical": "#f4f4f4",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       },
       "dark-muted": {
         "role": "neutral",
-        "displayName": "Chalk Shadow",
-        "canonical": "#d1d8d0",
-        "tonalRamp": ["#080d08", "#1e231d", "#373c36", "#515750", "#6d746c", "#8b918a", "#b3bab2", "#eaf1e9"]
+        "displayName": "Halftone Grey",
+        "canonical": "#d2d2d2",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3a3a3a",
+          "#555555",
+          "#717171",
+          "#8f8f8f",
+          "#b7b7b7",
+          "#eeeeee"
+        ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Editorial display",
-        "purpose": "Large homepage statement and major section headings."
+        "displayName": "Poster headline",
+        "purpose": "Oversized Barlow Condensed typography in the hero."
       },
       "section-heading": {
         "displayName": "Section heading",
-        "purpose": "Alegreya titles that establish the page's reading rhythm."
+        "purpose": "Condensed display titles that carry the print-like visual rhythm."
       },
       "body": {
         "displayName": "Reading text",
-        "purpose": "Public Sans paragraphs, navigation, and supporting copy."
+        "purpose": "Manrope paragraphs and supporting copy."
       },
       "body-large": {
-        "displayName": "Lead text",
-        "purpose": "Hero introduction and current-status summary."
+        "displayName": "Hero context",
+        "purpose": "The role and study statement beneath the poster artwork."
+      },
+      "body-small": {
+        "displayName": "Small copy",
+        "purpose": "Secondary details in the hero register and explanatory lines."
+      },
+      "body-compact": {
+        "displayName": "Compact copy",
+        "purpose": "Navigation, supporting facts, and short project metadata."
+      },
+      "wordmark": {
+        "displayName": "Personal wordmark",
+        "purpose": "The compact Barlow Condensed name in the site navigation."
+      },
+      "entry-heading": {
+        "displayName": "Editorial entry title",
+        "purpose": "Project, experience, education, and interest headings."
+      },
+      "mobile-display": {
+        "displayName": "Mobile poster headline",
+        "purpose": "A fluid hero display size that remains contained on narrow screens."
+      },
+      "collage-label": {
+        "displayName": "Collage micro-label",
+        "purpose": "Small print labels and registration marks on the poster sheets."
+      },
+      "collage-mark": {
+        "displayName": "Collage display mark",
+        "purpose": "Large letterforms inside the overlapping poster artwork."
+      },
+      "collage-caption": {
+        "displayName": "Collage caption",
+        "purpose": "Large condensed supporting words inside the illustrated sheets."
+      },
+      "collage-statement": {
+        "displayName": "Collage statement",
+        "purpose": "The bold condensed line on the dark poster sheet."
+      },
+      "collage-mark-mobile": {
+        "displayName": "Mobile collage mark",
+        "purpose": "Responsive letterforms scaled to the smaller poster composition."
+      },
+      "collage-caption-mobile": {
+        "displayName": "Mobile collage caption",
+        "purpose": "Responsive condensed caption sizing inside the poster sheets."
+      },
+      "status-summary": {
+        "displayName": "Status summary",
+        "purpose": "Current-focus copy, distinct from compact status metadata."
+      },
+      "contact-heading": {
+        "displayName": "Contact display",
+        "purpose": "The oversized typographic close at the end of the page."
       },
       "label": {
-        "displayName": "Editorial label",
-        "purpose": "Compact uppercase metadata and status labels."
-      },
-      "action": {
-        "displayName": "Text action",
-        "purpose": "Semibold text links with understated directional cues."
+        "displayName": "Print label",
+        "purpose": "Compact uppercase metadata."
       }
     },
     "shadows": [
       {
+        "name": "collage-sheet",
+        "value": "0 16px 30px rgb(17 17 17 / 14%)",
+        "purpose": "Lift overlapping artwork from the paper field without adding glow to the rest of the site."
+      },
+      {
         "name": "mobile-menu",
-        "value": "0 14px 28px rgb(32 42 36 / 12%)",
-        "purpose": "Separate the open mobile navigation from the paper surface without elevating ordinary content."
+        "value": "0 14px 28px rgb(17 17 17 / 12%)",
+        "purpose": "Separate the open mobile navigation from the page."
       }
     ],
     "motion": [
       {
-        "name": "link-and-menu-transition",
-        "value": "160ms ease",
-        "purpose": "Subtle color, arrow, and disclosure-mark transitions."
+        "name": "staggered-headline",
+        "value": "780ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Reveal hero letters with a quick stagger and a small rise/settle."
       },
       {
-        "name": "project-row-transition",
-        "value": "180ms ease",
-        "purpose": "Quiet response to project-row interaction."
+        "name": "accent-slab",
+        "value": "650ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Unfold the vermilion block behind the second headline line."
       },
       {
         "name": "reduced-motion",
-        "value": "0.01ms duration; automatic scroll behavior",
-        "purpose": "Minimize transitions and disable smooth scrolling when the user requests reduced motion."
+        "value": "animations disabled; content remains visible",
+        "purpose": "Keep all text present without entrance motion when requested."
       }
     ],
     "breakpoints": [
@@ -140,87 +316,89 @@
   },
   "components": [
     {
-      "name": "Desktop wordmark navigation",
+      "name": "Staggered poster headline",
+      "kind": "custom",
+      "refersTo": "hero-poster",
+      "description": "A three-line display statement animated character by character, with a red bar crossing its middle line.",
+      "html": "<h1 class=\"ds-poster-title\"><span>LOOK</span><span class=\"ds-accent-line\">BENEATH</span><span class=\"ds-last-line\">THE SURFACE.</span></h1>",
+      "css": ".ds-poster-title{position:relative;z-index:2;margin:0;color:var(--ink);font:800 clamp(5rem,14vw,12.5rem)/.68 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.055em;text-transform:uppercase}.ds-poster-title span{position:relative;display:block;width:fit-content;max-width:100%;white-space:nowrap;animation:ds-rise 780ms cubic-bezier(.16,1,.3,1) both}.ds-poster-title span:nth-child(2){animation-delay:145ms}.ds-poster-title span:nth-child(3){font-size:.67em;letter-spacing:-.05em;animation-delay:290ms}.ds-accent-line:before{position:absolute;z-index:-1;inset:38% -.22em 8% .17em;background:var(--accent);content:'';transform:skewX(-5deg)}@keyframes ds-rise{from{opacity:0;transform:translateY(.5em) rotate(2deg)}to{opacity:1;transform:translateY(0) rotate(0)}}@media(prefers-reduced-motion:reduce){.ds-poster-title span{animation:none}}"
+    },
+    {
+      "name": "Overlapping study sheets",
+      "kind": "custom",
+      "refersTo": "hero-poster",
+      "description": "Square, rotated paper tiles with abstract network and systems motifs; decorative, not fake project screenshots.",
+      "html": "<div class=\"ds-collage\"><div class=\"ds-sheet ds-network\"><span>NETWORK / 01</span><svg viewBox=\"0 0 100 70\" aria-hidden=\"true\"><path d=\"M8 55 31 16l29 35 32-42M8 55l43 10 41-14\"/><circle cx=\"8\" cy=\"55\" r=\"4\"/><circle cx=\"31\" cy=\"16\" r=\"4\"/><circle cx=\"60\" cy=\"51\" r=\"5\"/><circle cx=\"92\" cy=\"9\" r=\"4\"/></svg></div><div class=\"ds-sheet ds-red\"><b>FIELD<br>NOTES</b></div><div class=\"ds-sheet ds-paper\"><span>NETWORKS · SECURITY</span></div></div>",
+      "css": ".ds-collage{position:relative;isolation:isolate;width:100%;height:18rem}.ds-sheet{position:absolute;display:flex;flex-direction:column;justify-content:space-between;width:30%;height:80%;padding:1rem;border:1px solid rgb(17 17 17 / 55%);box-shadow:0 16px 30px rgb(17 17 17 / 14%)}.ds-sheet span{font:800 .6rem/1.3 Manrope,sans-serif;letter-spacing:.1em}.ds-network{z-index:1;bottom:0;left:8%;background:var(--ink);color:var(--dark-text);transform:rotate(-9deg)}.ds-network svg{width:100%;fill:none;stroke:var(--dark-text);stroke-width:1}.ds-red{z-index:3;top:0;left:30%;align-items:center;background:var(--accent);color:var(--ink);transform:rotate(-6deg)}.ds-red b{align-self:flex-start;font:800 2rem/.8 'Barlow Condensed',Impact,sans-serif}.ds-paper{z-index:2;top:8%;right:10%;background:var(--paper-soft);color:var(--ink);transform:rotate(7deg)}"
+    },
+    {
+      "name": "Poster text link",
+      "kind": "custom",
+      "refersTo": "poster-link",
+      "description": "A small high-contrast red text action with a directional mark.",
+      "html": "<a class=\"ds-poster-link\" href=\"#work\">Selected work <span aria-hidden=\"true\">&darr;</span></a>",
+      "css": ".ds-poster-link{display:inline-flex;align-items:center;gap:.55rem;color:var(--accent-ink);font:700 .92rem Manrope,sans-serif;text-decoration:none}.ds-poster-link span{transition:transform 160ms ease}.ds-poster-link:hover span{transform:translate(2px,-2px)}.ds-poster-link:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}"
+    },
+    {
+      "name": "Compact navigation",
       "kind": "nav",
-      "description": "A quiet wordmark and in-page links aligned above the editorial page.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Primary navigation\"><a class=\"ds-wordmark\" href=\"#top\">VINUGA</a><div class=\"ds-nav-links\"><a href=\"#about\">About</a><a href=\"#work\">Work</a><a href=\"#notes\">Notes</a><a href=\"#contact\">Contact</a></div></nav>",
-      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:2rem;border-bottom:1px solid var(--rule);padding:1.5rem 0;color:var(--ink)}.ds-wordmark{color:var(--ink);font:700 .9rem var(--font-body);letter-spacing:.18em;text-decoration:none}.ds-nav-links{display:flex;gap:clamp(1.1rem,3vw,2.5rem)}.ds-nav-links a{color:var(--ink-soft);font:400 .85rem var(--font-body);text-decoration:none;transition:color 160ms ease}.ds-nav a:hover{color:var(--accent)}.ds-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:40rem){.ds-nav-links{gap:.9rem}.ds-nav-links a{font-size:.76rem}}"
+      "description": "A dark condensed wordmark and quiet uppercase in-page links.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-wordmark\" href=\"#top\">VINUGA</a><div><a href=\"#about\">About</a><a href=\"#work\">Work</a><a href=\"#notes\">Notes</a><a href=\"#contact\">Contact</a></div></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 0;border-bottom:1px solid var(--rule)}.ds-wordmark{color:var(--ink);font:800 1.2rem 'Barlow Condensed',Impact,sans-serif;letter-spacing:.1em;text-decoration:none}.ds-nav div{display:flex;gap:clamp(.8rem,2.4vw,2rem)}.ds-nav div a{color:var(--ink-soft);font:700 .76rem Manrope,sans-serif;text-transform:uppercase;text-decoration:none}.ds-nav a:hover{color:var(--accent-ink)}.ds-nav a:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}"
     },
     {
-      "name": "Mobile disclosure navigation",
-      "kind": "nav",
-      "description": "Native disclosure navigation that remains keyboard operable and visually quiet.",
-      "html": "<details class=\"ds-mobile-menu\"><summary><span>Menu</span><span class=\"ds-menu-mark\" aria-hidden=\"true\"></span></summary><nav aria-label=\"Primary navigation\"><a href=\"#about\">About</a><a href=\"#work\">Work</a><a href=\"#notes\">Notes</a><a href=\"#contact\">Contact</a></nav></details>",
-      "css": ".ds-mobile-menu{position:relative;color:var(--ink);font:400 .84rem var(--font-body)}.ds-mobile-menu summary{display:flex;align-items:center;gap:.75rem;cursor:pointer;list-style:none;padding:.5rem 0}.ds-mobile-menu summary::-webkit-details-marker{display:none}.ds-menu-mark{position:relative;width:1rem;height:1rem}.ds-menu-mark:before,.ds-menu-mark:after{position:absolute;top:50%;left:0;width:100%;height:1px;background:currentColor;content:'';transition:transform 160ms ease}.ds-menu-mark:after{transform:translateY(4px)}.ds-mobile-menu[open] .ds-menu-mark:before{transform:rotate(45deg)}.ds-mobile-menu[open] .ds-menu-mark:after{transform:rotate(-45deg)}.ds-mobile-menu nav{position:absolute;top:calc(100% + 1rem);right:0;display:grid;min-width:16rem;padding:.5rem 1rem;border:1px solid var(--rule);background:var(--paper-soft);box-shadow:0 14px 28px rgb(32 42 36 / 12%)}.ds-mobile-menu nav a{padding:.75rem 0;color:var(--ink-soft);text-decoration:none}.ds-mobile-menu nav a+ a{border-top:1px solid var(--rule)}.ds-mobile-menu a:hover{color:var(--accent)}.ds-mobile-menu :focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
-    },
-    {
-      "name": "Editorial text action",
+      "name": "Current status field",
       "kind": "custom",
-      "refersTo": "editorial-link",
-      "description": "A text-first link for moving to work or contact, with a small directional cue.",
-      "html": "<a class=\"ds-text-link\" href=\"#work\">Selected work <span aria-hidden=\"true\">&darr;</span></a>",
-      "css": ".ds-text-link{display:inline-flex;align-items:center;gap:.55rem;color:var(--accent);font:600 .92rem var(--font-body);text-decoration:none}.ds-text-link span{transition:transform 160ms ease}.ds-text-link:hover span{transform:translate(2px,-2px)}.ds-text-link:hover{color:var(--ink)}.ds-text-link:focus-visible{outline:2px solid var(--accent);outline-offset:4px}"
+      "refersTo": "status-panel",
+      "description": "A full-width black section for manually maintained status and verified public activity.",
+      "html": "<section class=\"ds-status\"><h2>NOW</h2><p>Balancing an internship with study in network technology and cyber security.</p><dl><div><dt>Current focus</dt><dd>Network technology and cyber security</dd></div><div><dt>Learning</dt><dd>Networks, security, Linux, and software</dd></div></dl></section>",
+      "css": ".ds-status{background:var(--dark);color:var(--dark-text);padding:3rem 0}.ds-status h2{margin:0;color:var(--dark-text);font:700 3rem/1 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase}.ds-status p{max-width:52ch;color:var(--dark-muted);font:400 1rem/1.7 Manrope,sans-serif}.ds-status dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgb(244 244 244 / 25%)}.ds-status dl div{padding:1rem 1rem 1rem 0}.ds-status dt{color:var(--accent-soft);font:700 .72rem Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase}.ds-status dd{margin:0;color:var(--dark-text);font:400 .9rem/1.6 Manrope,sans-serif}@media(max-width:40rem){.ds-status dl{grid-template-columns:1fr}}"
     },
     {
-      "name": "Current status band",
+      "name": "Editorial project row",
       "kind": "custom",
-      "refersTo": "current-status-band",
-      "description": "The manual Now status, with a freshness marker and a separate focus summary.",
-      "html": "<section class=\"ds-status\"><div class=\"ds-status-heading\"><h2>Now</h2><p><span class=\"ds-status-dot\" aria-hidden=\"true\"></span>Last updated · 17 December</p></div><p class=\"ds-status-summary\">Balancing an internship with study in network technology and cyber security.</p><dl><div><dt>Current focus</dt><dd>Network technology and cyber security</dd></div><div><dt>Learning</dt><dd>Networking, security, Linux, and software</dd></div></dl></section>",
-      "css": ".ds-status{background:var(--dark);color:var(--dark-text);padding:clamp(3.5rem,7vw,6rem) 0}.ds-status-heading{display:flex;align-items:baseline;gap:1rem}.ds-status h2{margin:0;font:400 clamp(2.8rem,5vw,4.4rem)/1 var(--font-display);letter-spacing:-.035em}.ds-status-heading p{display:flex;align-items:center;gap:.5rem;color:var(--dark-muted);font:400 .75rem var(--font-body)}.ds-status-dot{width:.42rem;height:.42rem;border-radius:50%;background:var(--accent-soft)}.ds-status-summary{max-width:52ch;margin:1.5rem 0;color:var(--dark-text);font:400 clamp(1.05rem,1.7vw,1.3rem)/1.6 var(--font-body)}.ds-status dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgb(241 240 232 / 25%)}.ds-status dl div{padding:1.25rem 1.5rem 1.4rem 0}.ds-status dl div+div{padding-left:1.5rem;border-left:1px solid rgb(241 240 232 / 25%)}.ds-status dt{margin-bottom:.45rem;color:var(--accent-soft);font:700 .72rem var(--font-body);letter-spacing:.08em;text-transform:uppercase}.ds-status dd{margin:0;color:var(--dark-text);font:400 .91rem/1.65 var(--font-body)}@media(max-width:40rem){.ds-status dl{grid-template-columns:1fr}.ds-status dl div+div{padding-left:0;border-left:0;border-top:1px solid rgb(241 240 232 / 25%)}}"
-    },
-    {
-      "name": "Open project row",
-      "kind": "custom",
-      "description": "A project presentation divided by rules instead of a rounded card.",
-      "html": "<article class=\"ds-project\"><p class=\"ds-project-meta\">PERSONAL SITE</p><div><h3>This portfolio</h3><p>A small Astro and TypeScript site for my work, interests, and current focus.</p><p class=\"ds-project-tools\">Astro · TypeScript · CSS</p><a href=\"https://github.com/Vinuga530/personal_site\">Repository <span aria-hidden=\"true\">&nearr;</span></a></div></article>",
-      "css": ".ds-project{display:grid;grid-template-columns:minmax(8rem,.56fr) minmax(0,1fr);gap:1.4rem 2rem;padding:1.65rem 0 1.8rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}.ds-project-meta{margin:0;padding-top:.35rem;color:var(--muted);font:600 .73rem var(--font-body);letter-spacing:.06em}.ds-project h3{margin:0 0 .55rem;color:var(--ink);font:400 clamp(1.35rem,2vw,1.7rem)/1.2 var(--font-display)}.ds-project p{margin:0;color:var(--ink-soft);font:400 .95rem/1.75 var(--font-body)}.ds-project .ds-project-tools{margin-top:.75rem;color:var(--muted);font-size:.78rem}.ds-project a{display:inline-flex;gap:.35rem;margin-top:.8rem;color:var(--accent);font:600 .82rem var(--font-body)}.ds-project a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:40rem){.ds-project{grid-template-columns:1fr;gap:.55rem}}"
-    },
-    {
-      "name": "Contact link row",
-      "kind": "custom",
-      "description": "A verified contact channel inside the final dark invitation band.",
-      "html": "<ul class=\"ds-contact\"><li><a href=\"mailto:vkisath2@gmail.com\"><span>Email</span><span>vkisath2@gmail.com</span><span aria-hidden=\"true\">&nearr;</span></a></li></ul>",
-      "css": ".ds-contact{margin:0;padding:0;border-top:1px solid rgb(241 240 232 / 30%);list-style:none}.ds-contact li{border-bottom:1px solid rgb(241 240 232 / 30%)}.ds-contact a{display:grid;grid-template-columns:5rem minmax(0,1fr) 1rem;align-items:baseline;gap:.6rem;padding:.8rem 0;color:var(--dark-text);font:400 .82rem var(--font-body);text-decoration:none}.ds-contact a span:first-child{color:var(--accent-soft);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.ds-contact a span:nth-child(2){justify-self:end}.ds-contact a:hover{color:var(--accent-soft)}.ds-contact a:focus-visible{outline:2px solid var(--accent-soft);outline-offset:4px}"
+      "description": "An open, ruled project row with a small movement response instead of a card.",
+      "html": "<article class=\"ds-project\"><p>COMPANY WEBSITE</p><div><h3>Powernet corporate website</h3><p>Built with Astro and Keystatic, using Git-backed content and a staging workflow before publication.</p><a href=\"https://powernet.lk/\">Visit site <span aria-hidden=\"true\">&nearr;</span></a></div></article>",
+      "css": ".ds-project{display:grid;grid-template-columns:minmax(8rem,.56fr) minmax(0,1fr);gap:1.4rem 2rem;padding:1.4rem 0;border-bottom:1px solid var(--rule);transition:transform 220ms cubic-bezier(.16,1,.3,1),background-color 180ms ease}.ds-project:hover{background:rgb(17 17 17 / 3%);transform:translateX(.35rem)}.ds-project>p{margin:0;color:var(--muted);font:700 .72rem Manrope,sans-serif;letter-spacing:.08em}.ds-project h3{margin:0;color:var(--ink);font:700 1.5rem/1.2 'Barlow Condensed',Impact,sans-serif}.ds-project div>p{color:var(--ink-soft);font:400 .95rem/1.7 Manrope,sans-serif}.ds-project a{color:var(--accent-ink);font:700 .82rem Manrope,sans-serif}"
     }
   ],
   "narrative": {
-    "northStar": "The Working Field Journal",
-    "overview": "The site reads like a considered field journal: personal, observant, and grounded in the systems Vinuga is learning and working with. Its quiet-luxury direction comes from restraint rather than ornament: warm mineral paper, ink-dark passages, a single muted accent, editorial serif headlines, and generous room around the evidence.\n\nThe page is a continuous publication, not a product dashboard. It gives the writing and verified details the visual authority; fine rules, aligned metadata, and changes in paper tone do the organizing. The palette and structure should feel calm and human without making the work seem less technical.",
+    "northStar": "The Living Print Table",
+    "overview": "The portfolio feels like an art-directed print spread assembled from overlapping study sheets: blunt type, a sharply placed vermilion block, diagrammatic marks, and paper surfaces in a close grayscale range. It brings the energy of a graphic poster to Vinuga's real work without dressing technical interests up as a fake terminal or dashboard.\n\nThe first impression is a typographic statement crossed by a red slab and backed by a loose stack of illustrated sheets. The rest of the site carries that visual grammar through compact labels, decisive black bands, ruled project entries, and purposeful offset. Motion is a single composed entrance: headline letters arrive in a quick stagger, followed by the facts that ground the page.",
     "keyCharacteristics": [
-      "Editorial hierarchy with a personal, measured voice.",
-      "Paper-like neutral surfaces, deep green-black bands, and rare mulberry accents.",
-      "Flat composition, precise dividers, and generous whitespace instead of card grids."
+      "High-contrast grayscale with one vivid red and a darker, readable red for text.",
+      "Condensed uppercase display type paired with a calm, highly legible sans-serif.",
+      "Overlapping print-like composition, visible paper edges, and crisp rather than glossy depth."
     ],
     "rules": [
       {
-        "name": "The One Accent Rule",
-        "body": "Mulberry marks a link, label, or small point of emphasis; it never becomes a gradient, glow, or large decorative field.",
+        "name": "The Red-For-Reading Rule",
+        "body": "Use bright vermilion for large marks and shapes; use Ink-Red for text on light paper.",
         "section": "colors"
       },
       {
-        "name": "The Two-Voice Rule",
-        "body": "Use Alegreya for display headings and Public Sans for everything that must scan quickly; do not introduce a third type family for decoration.",
+        "name": "The Two-Tempo Rule",
+        "body": "Let display type move and interrupt; keep explanatory copy unhurried and easy to scan.",
         "section": "typography"
       },
       {
-        "name": "The Paper, Not Panels Rule",
-        "body": "Use alignment, spacing, tone, and rules to group content; keep project and interest entries open to the page.",
+        "name": "The Layer, Not Glow Rule",
+        "body": "Build depth with offset shapes and paper edges; do not add halos, gradient lighting, or decorative blur.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do keep role, study, focus, active projects, availability, and update date centralized in the status data file.",
-      "Do label old or invalid status data as needing review rather than presenting it as current.",
-      "Do use semantic headings, visible keyboard focus, readable contrast, and reduced-motion support.",
-      "Do prioritize verifiable projects and keep claims close to their evidence.",
-      "Do preserve the sparse, continuous editorial rhythm across screen sizes."
+      "Do use the vivid red for large graphic shapes and the darker red for readable links.",
+      "Do let select artwork and headline layers overlap without obscuring the facts.",
+      "Do keep the opening collage abstract and typographic rather than inventing a portrait or project screenshot.",
+      "Do use staggered motion for the hero only and honor reduced-motion preferences.",
+      "Do preserve verified work, study, contact information, status freshness, and public-activity fallback."
     ],
     "donts": [
-      "Don't claim availability, online presence, active projects, achievements, or activity that is not supported by the configured data.",
-      "Don't add fake metrics, testimonials, badges, terminal interfaces, network diagrams, or decorative gradients.",
-      "Don't turn each section or project into a rounded card.",
-      "Don't add a new typeface or accent color without a clear, durable role."
+      "Don't use bright red for small text on gray paper.",
+      "Don't add gradients, glowing edges, glass panels, or rounded dashboard cards.",
+      "Don't animate every section or hide content until it enters the viewport.",
+      "Don't imply availability, achievements, or project activity that is not configured or verified."
     ]
   }
 }

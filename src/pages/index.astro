@@ -17,47 +17,117 @@ const updatedOn = Number.isNaN(updatedAtTime)
       year: 'numeric',
       timeZone: 'Asia/Colombo',
     }).format(updatedAt);
+const heroLines = ['LOOK', 'BENEATH', 'THE SURFACE.'] as const;
 ---
 
 <Base>
   <!--
-  THESIS: A working field journal for practical network study, not a tech-themed dashboard or sales page.
-  OWN-WORLD: Mineral-grey paper, carbon ink, and one muted mulberry mark; expressive serif display, straightforward sans-serif text, and fine printed rules; no cards or decorative network diagrams.
-  STORY: Meet Vinuga, see his current work and study, inspect verifiable projects, then reach him directly.
-  FIRST VIEWPORT: A minimal wordmark and navigation sit above an oversized title and short introduction at left; a compact role-and-study register anchors the right, with two quiet text links below.
-  FORM: Candidate 7 of seven grounded directions, selected by seed c1390540. One continuous issue-like scroll orders profile, status, experience, work, interests, notes, and contact with generous spacing and no hidden archive.
+  THESIS: A living poster for a systems-minded intern, not a static portfolio template.
+  OWN-WORLD: Photocopied grayscale, vermilion blocks, condensed display type, and overlapping printed artifacts; no rounded cards or glossy effects.
+  STORY: Meet Vinuga, understand his work and study, explore verified projects, then get in touch.
+  FIRST VIEWPORT: A huge three-line headline spans the upper page; a red slab cuts behind its middle line, while a tilted collage overlaps beneath it and the intro/register anchor the bottom.
+  FORM: The supplied print-collage reference sets the direction; its cut-paper layers, tightly matched grayscale/red palette, and staggered type reveal carry through the full page.
   -->
   <section class="page-wrap hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <h1 id="hero-title">I want to understand what happens underneath.</h1>
-      <p class="hero-intro">
-        I'm Vinuga - a Cybersecurity and Network Intern at Powernet Pvt Ltd, and a Network
-        Technology &amp; Cyber Security student. I'm interested in networking, cybersecurity,
-        Linux, and the software that helps systems work well.
-      </p>
-      <div class="hero-links">
-        <a class="text-link" href="#work">Selected work <span aria-hidden="true">↓</span></a>
-        <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      <h1
+        id="hero-title"
+        class="hero-title"
+        aria-label="Look beneath the surface."
+      >
+        {heroLines.map((line, lineIndex) => (
+          <span
+            class:list={[
+              'hero-line',
+              { 'hero-line--accent': lineIndex === 1, 'hero-line--small': lineIndex === 2 },
+            ]}
+            aria-hidden="true"
+          >
+            {Array.from(line).map((character, characterIndex) =>
+              character === ' ' ? (
+                <span class="hero-word-space" />
+              ) : (
+                <span
+                  class="hero-letter"
+                  style={`--letter-index:${characterIndex};--line-index:${lineIndex}`}
+                >
+                  {character}
+                </span>
+              ),
+            )}
+          </span>
+        ))}
+      </h1>
+
+      <figure class="hero-collage" aria-hidden="true">
+        <div class="collage-sheet collage-sheet--signal">
+          <span class="collage-label">NETWORK / 01</span>
+          <svg viewBox="0 0 240 180" fill="none">
+            <path d="M25 126 78 47l63 72 69-87M25 126l92 25 86-32M78 47l23 89 109-7" />
+            <circle cx="25" cy="126" r="8" />
+            <circle cx="78" cy="47" r="8" />
+            <circle cx="141" cy="119" r="11" />
+            <circle cx="210" cy="32" r="8" />
+            <circle cx="117" cy="151" r="6" />
+            <circle cx="203" cy="119" r="8" />
+          </svg>
+          <span class="collage-index">SYSTEMS IN MOTION</span>
+        </div>
+        <div class="collage-sheet collage-sheet--red">
+          <span class="collage-red-mark">V.</span>
+          <span class="collage-red-caption">FIELD<br />NOTES</span>
+          <span class="collage-red-index">COLOMBO · LK</span>
+        </div>
+        <div class="collage-sheet collage-sheet--paper">
+          <span class="collage-label">STUDY / 02</span>
+          <svg class="collage-orbit" viewBox="0 0 220 220" fill="none">
+            <circle cx="110" cy="110" r="77" />
+            <circle cx="110" cy="110" r="48" />
+            <circle cx="110" cy="110" r="18" />
+            <path d="M110 10v200M10 110h200M40 40l140 140m0-140L40 180" />
+            <circle class="orbit-node" cx="187" cy="110" r="8" />
+          </svg>
+          <span class="collage-index">NETWORKS · SECURITY</span>
+        </div>
+        <div class="collage-sheet collage-sheet--black">
+          <span class="collage-black-statement">THINK<br />IN<br />LAYERS.</span>
+          <span class="collage-index">VINUGA KISATH</span>
+        </div>
+        <span class="collage-registration" aria-hidden="true">●</span>
+      </figure>
+
+      <div class="hero-floor">
+        <div class="hero-introduction">
+          <p class="hero-intro">
+            I'm Vinuga — a Cybersecurity and Network Intern at Powernet Pvt Ltd, and a
+            Network Technology &amp; Cyber Security student. I'm interested in networking,
+            cybersecurity, Linux, and the software that helps systems work well.
+          </p>
+          <div class="hero-links">
+            <a class="text-link" href="#work">Selected work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-register" aria-label="At a glance">
+          <p class="register-title">At a glance</p>
+          <dl>
+            <div>
+              <dt>Work</dt>
+              <dd>{experience.title}<br />{experience.company}</dd>
+            </div>
+            <div>
+              <dt>Study</dt>
+              <dd>{education.qualification}<br />{education.institution}</dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>{site.location}</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </div>
-
-    <aside class="hero-register" aria-label="At a glance">
-      <p class="register-title">At a glance</p>
-      <dl>
-        <div>
-          <dt>Work</dt>
-          <dd>{experience.title}<br />{experience.company}</dd>
-        </div>
-        <div>
-          <dt>Study</dt>
-          <dd>{education.qualification}<br />{education.institution}</dd>
-        </div>
-        <div>
-          <dt>Based in</dt>
-          <dd>{site.location}</dd>
-        </div>
-      </dl>
-    </aside>
   </section>
 
   <section class="now-section" id="now" aria-labelledby="now-title">
